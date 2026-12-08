@@ -56,9 +56,20 @@ Crie um super app moderno chamado **RemoteHub** — a plataforma definitiva para
 - Criação de alertas por palavra-chave, empresa ou job board
 - Notificações
 
+## Mockups de referência (light mode, profissional e limpo)
+Os mockups visuais das telas principais foram gerados e devem ser seguidos de perto:
+- Home / Dashboard: saudacao + busca + vagas do dia + empresas + bottom nav
+- Agregador de Vagas: filtros + cards ricos com logo, salario, tags, salvar/candidatar
+- Empresas Remote DNA: lista limpa com badges
+- Diretório de Recursos: abas por categoria
+- Recomendações com IA: skills + sugestoes personalizadas
+- Nômades Digitais: mapa + cards de housing/work
+- Perfil do Usuário: stats + abas
+- Favoritos e Alertas: lista de salvos + criação de alertas
+
 ## Requisitos de qualidade
 - Código limpo, tipado e componentizado
-- Design profissional, limpo e claro (light mode)
+- Design profissional, limpo e claro (light mode) exatamente como os mockups
 - Responsivo perfeito
 - Performance alta
 - Dados inicialmente populados a partir do parsing do README.md deste repositório
